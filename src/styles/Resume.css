@@ -1,0 +1,14 @@
+.resume {
+    display: flex;
+    flex-direction: column
+}
+
+.full-name {
+    align-self: center;
+    font-weight: bold;
+}
+
+.contact-details {
+    display: flex;
+    gap: 2vw;
+}
